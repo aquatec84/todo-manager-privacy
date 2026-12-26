@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Todo Manager
 
-Stand: 25. Dezember 2026
+Stand: 26. Dezember 2026
 
 Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat keinen Internetzugang, kein Konto, keine Werbung und keine Analyse- oder Tracking-Werkzeuge. Der Entwickler erhält keine Daten von dir.
 
@@ -16,7 +16,7 @@ Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat kein
 
 6. Teilen und Kopieren. Text, den du aus einer anderen App mit Todo Manager teilst, landet im Eingang. Was du aus der App kopierst oder teilst, geht nur an die App, die du dafür auswählst.
 
-7. Berechtigungen. Kalender lesen und schreiben (für Punkt 2), Biometrie (für Punkt 5) sowie Hintergrundarbeit nach einem Neustart, für die wöchentliche Sicherung und wiederkehrende Aufgaben. Den Netzwerkstatus fragt nur eine Android-Bibliothek für Hintergrundarbeit ab; die App selbst nutzt kein Internet.
+7. Berechtigungen. Kalender lesen und schreiben (für Punkt 2), Biometrie (für Punkt 5), Benachrichtigungen (für die morgendliche Tagesübersicht, abschaltbar; sie zeigt Aufgaben nur auf dem Gerät an) sowie Hintergrundarbeit nach einem Neustart, für die wöchentliche Sicherung und wiederkehrende Aufgaben. Den Netzwerkstatus fragt nur eine Android-Bibliothek für Hintergrundarbeit ab; die App selbst nutzt kein Internet.
 
 8. Löschen. Deinstallierst du die App, löscht Android alle Daten der App auf dem Gerät. Kopien in einem gewählten Ordner, exportierte Dateien und Einträge im Kalender löschst du selbst.
 
@@ -30,7 +30,7 @@ Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat kein
 
 # Privacy policy for Todo Manager
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 In short: Todo Manager does not collect any personal data. The app has no internet access, no account, no ads and no analytics or tracking tools. The developer receives no data from you.
 
@@ -46,7 +46,7 @@ In short: Todo Manager does not collect any personal data. The app has no intern
 
 6. Sharing and copying. Text you share with Todo Manager from another app goes into the inbox. What you copy or share from the app only goes to the app you choose for it.
 
-7. Permissions. Read and write the calendar (for point 2), biometrics (for point 5) and background work after a restart, for the weekly backup and repeating tasks. Only an Android library for background work checks the network status; the app itself does not use the internet.
+7. Permissions. Read and write the calendar (for point 2), biometrics (for point 5), notifications (for the morning daily overview, can be switched off; it shows tasks on the device only) and background work after a restart, for the weekly backup and repeating tasks. Only an Android library for background work checks the network status; the app itself does not use the internet.
 
 8. Deletion. If you uninstall the app, Android deletes all of the app's data on the device. Copies in a chosen folder, exported files and calendar entries are deleted by you.
 
