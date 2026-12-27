@@ -1,6 +1,6 @@
 # Datenschutzerklärung für Todo Manager
 
-Stand: 26. Dezember 2026
+Stand: 27. Dezember 2026
 
 Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat keinen Internetzugang, kein Konto, keine Werbung und keine Analyse- oder Tracking-Werkzeuge. Der Entwickler erhält keine Daten von dir.
 
@@ -14,7 +14,7 @@ Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat kein
 
 5. App-Sperre (freiwillig). Fingerabdruck, Gesicht oder Gerätesperre prüft Android selbst. Die App erhält keine biometrischen Daten.
 
-6. Teilen und Kopieren. Text, den du aus einer anderen App mit Todo Manager teilst, landet im Eingang. Was du aus der App kopierst oder teilst, geht nur an die App, die du dafür auswählst.
+6. Teilen und Kopieren. Text, den du aus einer anderen App mit Todo Manager teilst, landet im Eingang. Was du aus der App kopierst oder teilst, geht nur an die App, die du dafür auswählst. Eine Textliste, die du einfügst oder als Datei wählst, liest die App nur auf dem Gerät. Schaltest du „Aufgaben diktieren“ ein (Standard aus), hört die Spracheingabe von Android zu und gibt der App nur den erkannten Text; die Spracheingabe von Google schickt die Aufnahme dafür meist an Google, außer die Offline-Spracherkennung ist installiert.
 
 7. Berechtigungen. Kalender lesen und schreiben (für Punkt 2), Biometrie (für Punkt 5), Benachrichtigungen (für die morgendliche Tagesübersicht, abschaltbar; sie zeigt Aufgaben nur auf dem Gerät an) sowie Hintergrundarbeit nach einem Neustart, für die wöchentliche Sicherung und wiederkehrende Aufgaben. Den Netzwerkstatus fragt nur eine Android-Bibliothek für Hintergrundarbeit ab; die App selbst nutzt kein Internet.
 
@@ -30,7 +30,7 @@ Kurz gesagt: Todo Manager erhebt keine personenbezogenen Daten. Die App hat kein
 
 # Privacy policy for Todo Manager
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 In short: Todo Manager does not collect any personal data. The app has no internet access, no account, no ads and no analytics or tracking tools. The developer receives no data from you.
 
@@ -44,7 +44,7 @@ In short: Todo Manager does not collect any personal data. The app has no intern
 
 5. App lock (optional). Fingerprint, face or screen lock are checked by Android itself. The app receives no biometric data.
 
-6. Sharing and copying. Text you share with Todo Manager from another app goes into the inbox. What you copy or share from the app only goes to the app you choose for it.
+6. Sharing and copying. Text you share with Todo Manager from another app goes into the inbox. What you copy or share from the app only goes to the app you choose for it. A text list you paste or choose as a file is read on the device only. If you switch on “Dictate tasks” (off by default), Android's speech input listens and gives the app only the recognised text; Google's speech input usually sends the recording to Google for this unless offline speech recognition is installed.
 
 7. Permissions. Read and write the calendar (for point 2), biometrics (for point 5), notifications (for the morning daily overview, can be switched off; it shows tasks on the device only) and background work after a restart, for the weekly backup and repeating tasks. Only an Android library for background work checks the network status; the app itself does not use the internet.
 
